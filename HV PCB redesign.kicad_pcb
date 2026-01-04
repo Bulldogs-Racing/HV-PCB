@@ -139,6 +139,7 @@
 			(at -7.4 10.5 270)
 			(unlocked yes)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f01b0182-f444-43be-9afc-2c293f03d1b8")
 			(effects
 				(font
@@ -666,6 +667,7 @@
 			(at -7.4 10.5 180)
 			(unlocked yes)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ca86143e-190d-4fe1-a296-7955a49140a7")
 			(effects
 				(font
@@ -5797,6 +5799,7 @@
 			(at -7.4 10.5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a75ebfe1-68f4-4407-b4d4-1c2ae38fdf81")
 			(effects
 				(font
@@ -6505,6 +6508,7 @@
 			(at -7.4 10.5 180)
 			(unlocked yes)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "d4f1edcd-543f-4bfd-8ded-de2c40b349c4")
 			(effects
 				(font
